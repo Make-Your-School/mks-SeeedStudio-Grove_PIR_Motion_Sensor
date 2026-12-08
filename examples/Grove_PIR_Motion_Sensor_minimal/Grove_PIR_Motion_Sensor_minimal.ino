@@ -7,7 +7,7 @@
 void setup()
 {
     pinMode(PIR_MOTION_SENSOR, INPUT);
-    Serial.begin(9600);  
+    Serial.begin(115200);  
 
 }
 
