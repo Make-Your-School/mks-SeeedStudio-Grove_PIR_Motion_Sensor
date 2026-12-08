@@ -12,4 +12,4 @@ Der Sensor erkennt Bewegungen von Personen.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- `Hi,people is coming` (Bewegung erkannt) oder `Watching` (keine Bewegung)
+- dort erscheint `Bewegung erkannt` oder `keine Bewegung`
