@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_PIR_Motion_Sensor_minimal.ino");
+    Serial.println("Bewegungsmelder-minimal.ino");
 
     // der Sensor ist ein Eingang
     pinMode(sensorPin, INPUT);
