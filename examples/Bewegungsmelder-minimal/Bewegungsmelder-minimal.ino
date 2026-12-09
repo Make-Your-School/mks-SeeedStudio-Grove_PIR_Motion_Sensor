@@ -1,5 +1,6 @@
 // minimal Beispiel für den Bewegungs Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_PIR_Motion_Sensor
 
 // Pin, an dem der Bewegungs Sensor angeschlossen ist
 const int sensorPin = 2;
